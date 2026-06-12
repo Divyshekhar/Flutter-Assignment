@@ -96,12 +96,6 @@ Run static analysis:
 flutter analyze
 ```
 
-Run tests if a `test/` folder is added:
-
-```bash
-flutter test
-```
-
 ## Notes
 
 - The app fetches live product data from `https://dummyjson.com/products`, so an internet connection is required for the first load.
